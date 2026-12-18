@@ -1,0 +1,374 @@
+@import "tailwindcss";
+
+@theme {
+  --color-obsidian-bg: #1C1B19;
+  --color-obsidian-dark: #141312;
+  --color-obsidian-elevated: #24221F;
+  --color-gold: #DBA543;
+  --color-gold-light: #E8BD6B;
+  --color-ivory: #F3EFE6;
+  --color-border-subtle: rgba(255, 255, 255, 0.16);
+
+  --font-serif: 'Fraunces', serif;
+  --font-sans: 'Urbanist', sans-serif;
+  --font-script: 'Herr Von Muellerhoff', cursive;
+}
+
+@layer base {
+  html {
+    scroll-behavior: smooth;
+    background-color: #1C1B19;
+    color: #ffffff;
+  }
+
+  body {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+    line-height: 1.8;
+    letter-spacing: 0.6px;
+    background-color: #1C1B19;
+    color: #ffffff;
+    overflow-x: hidden;
+  }
+
+  :focus-visible {
+    outline: 2px solid #DBA543;
+    outline-offset: 2px;
+  }
+
+  h1, h2, h3, h4, h5, h6,
+  .h1, .h2, .h3, .h4, .h5, .h6 {
+    font-family: 'Fraunces', serif;
+    color: #ffffff;
+    font-weight: 300;
+    letter-spacing: 0px;
+  }
+
+  h1, .h1 {
+    font-size: 44px;
+    line-height: 1.08;
+  }
+  h2, .h2 {
+    font-size: 36px;
+    line-height: 1.15;
+  }
+  h3, .h3 {
+    font-size: 28px;
+    line-height: 1.25;
+  }
+  h4, .h4 {
+    font-size: 24px;
+    line-height: 1.3;
+  }
+  h5, .h5 {
+    font-size: 18px;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+  h6, .h6 {
+    font-family: 'Urbanist', sans-serif;
+    font-size: 15px;
+    font-weight: 400;
+    letter-spacing: 1.5px;
+    text-transform: uppercase;
+  }
+
+  @media (min-width: 768px) {
+    h1, .h1 { font-size: 64px; }
+    h2, .h2 { font-size: 44px; }
+    h3, .h3 { font-size: 34px; }
+    h4, .h4 { font-size: 28px; }
+  }
+
+  @media (min-width: 993px) {
+    h1, .h1 { font-size: 100px; }
+    h2, .h2 { font-size: 60px; }
+    h3, .h3 { font-size: 40px; }
+    h4, .h4 { font-size: 30px; }
+    h5, .h5 { font-size: 20px; }
+    h6, .h6 { font-size: 16px; }
+  }
+}
+
+/* Custom Animations */
+@keyframes rotateText {
+  from {
+    transform: rotate(0deg);
+  }
+  to {
+    transform: rotate(360deg);
+  }
+}
+
+@keyframes kenBurns {
+  0% {
+    transform: scale(1);
+  }
+  50% {
+    transform: scale(1.07);
+  }
+  100% {
+    transform: scale(1);
+  }
+}
+
+@keyframes pulseRing {
+  0% {
+    transform: scale(1);
+    opacity: 0.7;
+  }
+  70% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+  100% {
+    transform: scale(1.45);
+    opacity: 0;
+  }
+}
+
+.animate-rotate-text {
+  animation: rotateText 10s linear infinite;
+}
+
+.animate-ken-burns {
+  animation: kenBurns 22s ease-in-out infinite;
+}
+
+.animate-pulse-ring {
+  animation: pulseRing 2.2s cubic-bezier(0.24, 0, 0.38, 1) infinite;
+}
+
+/* Double-Layer Royal Gold Curtain Button */
+.btn-elegant {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 35px;
+  height: 50px;
+  background-color: #DBA543;
+  border: 2px solid #DBA543;
+  color: #000000;
+  font-family: 'Urbanist', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  text-decoration: none;
+}
+
+.btn-elegant::before {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  top: -200%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background-color: #141312;
+  z-index: 1;
+  transition: all 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-elegant:hover::before {
+  top: -25%;
+}
+
+.btn-elegant .btn-wrap {
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  display: inline-block;
+  height: 18px;
+  line-height: 18px;
+}
+
+.btn-elegant .btn-wrap .text-one,
+.btn-elegant .btn-wrap .text-two {
+  display: block;
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-elegant .btn-wrap .text-one {
+  color: #000000;
+}
+
+.btn-elegant .btn-wrap .text-two {
+  color: #ffffff;
+}
+
+.btn-elegant:hover .btn-wrap .text-one,
+.btn-elegant:hover .btn-wrap .text-two {
+  transform: translateY(-100%);
+}
+
+/* Dark / Outline variant */
+.btn-elegant-outline {
+  position: relative;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  padding: 0 35px;
+  height: 50px;
+  background-color: transparent;
+  border: 1px solid #DBA543;
+  color: #ffffff;
+  font-family: 'Urbanist', sans-serif;
+  font-size: 12px;
+  font-weight: 700;
+  letter-spacing: 1.6px;
+  text-transform: uppercase;
+  overflow: hidden;
+  cursor: pointer;
+  transition: all 0.35s ease;
+  text-decoration: none;
+}
+
+.btn-elegant-outline::before {
+  content: '';
+  position: absolute;
+  width: 200%;
+  height: 200%;
+  top: -200%;
+  left: 50%;
+  transform: translateX(-50%);
+  border-radius: 50%;
+  background-color: #DBA543;
+  z-index: 1;
+  transition: all 0.45s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-elegant-outline:hover::before {
+  top: -25%;
+}
+
+.btn-elegant-outline .btn-wrap {
+  position: relative;
+  z-index: 2;
+  overflow: hidden;
+  display: inline-block;
+  height: 18px;
+  line-height: 18px;
+}
+
+.btn-elegant-outline .btn-wrap .text-one,
+.btn-elegant-outline .btn-wrap .text-two {
+  display: block;
+  transition: transform 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+}
+
+.btn-elegant-outline .btn-wrap .text-one {
+  color: #ffffff;
+}
+
+.btn-elegant-outline .btn-wrap .text-two {
+  color: #000000;
+}
+
+.btn-elegant-outline:hover .btn-wrap .text-one,
+.btn-elegant-outline:hover .btn-wrap .text-two {
+  transform: translateY(-100%);
+}
+
+/* Signature Arched Frame */
+.arched-frame {
+  position: relative;
+  border-radius: 500px 500px 0 0;
+  overflow: hidden;
+}
+
+.arched-frame::before {
+  content: '';
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  right: 15px;
+  bottom: 15px;
+  border: 1px solid #DBA543;
+  border-radius: 500px 500px 0 0;
+  pointer-events: none;
+  z-index: 2;
+}
+
+/* Obsidian Patterned Dark Surface (neutralizes underlying pattern tint) */
+.pattern-bg {
+  background-color: #141312;
+  background-image:
+    linear-gradient(rgba(20, 19, 18, 0.84), rgba(20, 19, 18, 0.84)),
+    url('/assets/pattern-dark.png');
+  background-size: auto, 157px auto;
+  background-repeat: repeat;
+}
+
+/* Form Input Styling */
+.elegant-input {
+  width: 100%;
+  background-color: #141312;
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  color: #ffffff;
+  padding: 14px 20px;
+  font-family: 'Urbanist', sans-serif;
+  font-size: 15px;
+  outline: none;
+  transition: border-color 0.3s ease, background-color 0.3s ease;
+}
+
+.elegant-input::placeholder {
+  color: rgba(255, 255, 255, 0.55);
+}
+
+.elegant-input:focus {
+  border-color: #DBA543;
+  background-color: #181715;
+}
+
+/* Subtle custom scrollbar */
+::-webkit-scrollbar {
+  width: 8px;
+}
+::-webkit-scrollbar-track {
+  background: #141312;
+}
+::-webkit-scrollbar-thumb {
+  background: #DBA543;
+}
+
+/* Halve the vertical breathing room on content sections site-wide. */
+main section[class*="py-20"] {
+  padding-top: 2.5rem;
+  padding-bottom: 2.5rem;
+}
+
+main section[class*="py-16"] {
+  padding-top: 2rem;
+  padding-bottom: 2rem;
+}
+
+main section[class*="py-12"] {
+  padding-top: 1.5rem;
+  padding-bottom: 1.5rem;
+}
+
+main section[class*="pt-20"][class*="pb-16"] {
+  padding-top: 2.5rem;
+  padding-bottom: 2rem;
+}
+
+main section[class*="pt-24"][class*="pb-20"] {
+  padding-top: 3rem;
+  padding-bottom: 2.5rem;
+}
+
+@media (min-width: 768px) {
+  main section[class*="md:py-28"] {
+    padding-top: 3.5rem;
+    padding-bottom: 3.5rem;
+  }
+}
