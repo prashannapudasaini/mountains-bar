@@ -22,7 +22,7 @@ export default function PricingPage() {
 
       {/* 3 Package Cards */}
       <section className="py-20 bg-[#1C1B19]">
-        <div className="max-w-[1200px] mx-auto px-5 md:px-10 grid grid-cols-1 md:grid-cols-3 gap-8 items-stretch">
+        <div className="max-w-[1200px] mx-auto px-5 md:px-10 grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 lg:gap-8 items-stretch">
           {PRICING_PLANS.map((plan) => (
             <div
               key={plan.id}

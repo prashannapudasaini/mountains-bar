@@ -18,7 +18,7 @@ export default function RecentUpdatesSection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-3 gap-8">
+        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6 lg:gap-8">
           {BLOG_POSTS.map((post) => (
             <article key={post.id} className="group flex flex-col">
               <Link

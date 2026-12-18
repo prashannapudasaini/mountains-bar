@@ -51,15 +51,15 @@ export default function Header() {
           </Link>
 
           {/* Flat Desktop Navigation (No Dropdowns) */}
-          <nav className="hidden lg:flex items-center justify-center">
-            <ul className="flex items-center gap-1">
+          <nav className="hidden xl:flex items-center justify-center">
+            <ul className="flex items-center gap-0 2xl:gap-1">
               {NAV_ITEMS.map((item) => {
                 const active = isActive(item);
                 return (
                   <li key={item.label} className="h-20 flex items-center">
                     <Link
                       to={item.to}
-                      className={`relative px-4 h-full flex items-center text-[12px] font-bold uppercase tracking-[1.4px] transition-colors ${
+                      className={`relative px-2 2xl:px-4 h-full flex items-center text-[11px] 2xl:text-[12px] font-bold uppercase tracking-[0.1em] transition-colors ${
                         active ? 'text-[#DBA543]' : 'text-white hover:text-[#DBA543]'
                       }`}
                     >
@@ -128,7 +128,7 @@ export default function Header() {
           </div>
 
           {/* Mobile Direct Navigation */}
-          <div className="lg:hidden py-6 border-b border-white/15 space-y-2">
+          <div className="xl:hidden py-6 border-b border-white/15 space-y-2">
             {NAV_ITEMS.map((item) => {
               const active = isActive(item);
               return (

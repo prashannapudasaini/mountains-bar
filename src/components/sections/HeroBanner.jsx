@@ -6,7 +6,7 @@ export default function HeroBanner() {
   const { openReservation } = useModal();
 
   return (
-    <section className="relative h-screen min-h-[680px] max-h-[1040px] w-full overflow-hidden flex items-center justify-center bg-[#141312]">
+    <section className="relative h-[100svh] min-h-[620px] sm:min-h-[680px] max-h-[1040px] w-full overflow-hidden flex items-center justify-center bg-[#141312]">
       {/* Fullscreen Video Background */}
       <video
         autoPlay
@@ -25,23 +25,23 @@ export default function HeroBanner() {
 
       {/* Center Display Headline */}
       <div className="relative z-10 max-w-5xl mx-auto px-6 text-center select-none">
-        <div className="inline-flex items-center gap-2.5 text-[#DBA543] text-[11px] sm:text-xs font-bold uppercase tracking-[0.25em] mb-4">
+        <div className="mx-auto flex max-w-[34rem] items-center justify-center gap-2 text-[#DBA543] text-[9px] sm:text-xs font-bold uppercase tracking-[0.16em] sm:tracking-[0.25em] mb-4">
           <GoldStar className="w-2.5 h-2.5" />
           <span>{SITE_INFO.subtitle}</span>
           <GoldStar className="w-2.5 h-2.5" />
         </div>
-        <h1 className="font-serif font-light text-white text-[52px] sm:text-[74px] lg:text-[100px] leading-[1.03] tracking-normal mb-2">
+        <h1 className="font-serif font-light text-white text-[clamp(2.8rem,10vw,6.25rem)] leading-[1.03] tracking-normal mb-2">
           Where
           <br />
           Taste Meets
         </h1>
         <div
-          className="text-white/95 text-[82px] sm:text-[140px] lg:text-[220px] leading-[0.35] lg:leading-[0.26] pointer-events-none"
+          className="text-white/95 text-[clamp(5rem,19vw,13.75rem)] leading-[0.32] pointer-events-none"
           style={{ fontFamily: "'Herr Von Muellerhoff', cursive" }}
         >
           elegance
         </div>
-        <p className="mt-10 sm:mt-14 max-w-xl mx-auto text-xs sm:text-sm text-white/80 tracking-wide leading-relaxed">
+        <p className="mt-8 sm:mt-14 max-w-xl mx-auto text-xs sm:text-sm text-white/80 tracking-wide leading-relaxed px-2">
           Hand-ground whole spices, 18-hour slow-simmered curries, clay-oven
           tandoor classics, and botanical cocktails served nightly in the Grand
           Quarter.

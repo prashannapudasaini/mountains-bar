@@ -87,7 +87,7 @@ export default function ContactPage() {
 
       {/* Guest Information Strip */}
       <section className="py-12 bg-[#141312] border-t border-white/10">
-        <div className="max-w-[1280px] mx-auto px-5 md:px-10 grid grid-cols-1 md:grid-cols-3 gap-6">
+        <div className="max-w-[1280px] mx-auto px-5 md:px-10 grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5 lg:gap-6">
           <div className="p-6 border border-white/15 bg-[#1C1B19]">
             <span className="block text-[11px] font-bold uppercase tracking-[0.2em] text-[#DBA543] mb-2">
               Valet &amp; Parking
@@ -148,7 +148,7 @@ export default function ContactPage() {
                 }}
                 className="space-y-4"
               >
-                <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+                <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
                   <input
                     type="text"
                     required

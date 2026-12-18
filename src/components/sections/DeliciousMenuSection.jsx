@@ -30,10 +30,10 @@ function MenuDishRow({ item, ecommerce }) {
       </Link>
 
       <div className="flex-1 min-w-0">
-        <div className="flex items-baseline gap-3 mb-1.5">
+        <div className="flex flex-wrap items-baseline gap-x-3 gap-y-1 mb-1.5">
           <Link
             to={`/product/${item.slug}`}
-            className="font-serif text-xl sm:text-[22px] font-light text-white hover:text-[#DBA543] transition-colors shrink-0"
+            className="min-w-0 max-w-full break-words font-serif text-lg sm:text-[22px] font-light leading-tight text-white hover:text-[#DBA543] transition-colors sm:shrink-0"
           >
             {item.title}
           </Link>
@@ -44,9 +44,9 @@ function MenuDishRow({ item, ecommerce }) {
             </span>
           )}
 
-          <span className="flex-1 border-b border-dotted border-white/25 min-w-[20px]" />
+          <span className="hidden sm:block flex-1 border-b border-dotted border-white/25 min-w-[20px]" />
 
-          <div className="flex items-baseline gap-2 shrink-0">
+          <div className="ml-auto flex items-baseline gap-2 shrink-0 sm:ml-0">
             {ecommerce && item.originalPrice && (
               <span className="text-xs text-white/45 line-through">
                 ${item.originalPrice.toFixed(2)}
@@ -79,7 +79,7 @@ function MenuDishRow({ item, ecommerce }) {
           ))}
         </div>
 
-        <div className="flex items-end justify-between gap-4">
+        <div className="flex flex-col items-start justify-between gap-3 sm:flex-row sm:items-end sm:gap-4">
           <div className="space-y-1">
             <p className="text-sm text-white/75 leading-relaxed">
               {item.description}

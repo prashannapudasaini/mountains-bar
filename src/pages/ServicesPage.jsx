@@ -109,7 +109,7 @@ export default function ServicesPage() {
             title="Verified Diner Ratings"
             className="mb-12"
           />
-          <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
+          <div className="grid grid-cols-1 sm:grid-cols-2 xl:grid-cols-3 gap-5 lg:gap-6">
             {[
               { platform: 'Google Reviews', score: '4.9 / 5.0', count: '1,240+ Verified Diners' },
               { platform: 'TripAdvisor', score: '5.0 / 5.0', count: 'Travelers’ Choice 2025' },

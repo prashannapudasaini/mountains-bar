@@ -105,7 +105,7 @@ export default function ReservationModal() {
               />
             </div>
 
-            <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-4">
               <div className="relative">
                 <Users className="w-4 h-4 text-[#DBA543] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" />
                 <select

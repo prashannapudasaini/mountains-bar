@@ -188,7 +188,7 @@ export default function ReservationPage({ variant = 'metform' }) {
                     e.preventDefault();
                     setBooked(true);
                   }}
-                  className="grid grid-cols-1 sm:grid-cols-4 gap-4 items-center"
+                  className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4 items-center"
                 >
                   <div className="relative">
                     <Users className="w-4 h-4 text-[#DBA543] absolute left-4 top-1/2 -translate-y-1/2 pointer-events-none" />
@@ -229,7 +229,7 @@ export default function ReservationPage({ variant = 'metform' }) {
                       ))}
                     </select>
                   </div>
-                  <ElegantButton type="submit" className="w-full">
+                  <ElegantButton type="submit" className="w-full sm:col-span-2 lg:col-span-1">
                     Find a Table
                   </ElegantButton>
                 </form>
