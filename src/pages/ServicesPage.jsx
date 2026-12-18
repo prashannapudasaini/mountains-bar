@@ -12,13 +12,13 @@ const SERVICE_BANDS = [
     eyebrow: 'fine dining',
     title: 'Luxury Full-service Restaurant',
     description:
-      'An intimate candlelit dining room offering attentive tableside service, sommelier wine & cocktail pairings, and multi-course Indian tasting menus curated nightly by Chef Lorenzo.',
+      'An intimate candlelit dining room offering attentive tableside service, sommelier wine & cocktail pairings, and multi-course Indian tasting menus curated nightly by Chef Rajesh.',
     highlights: [
       '84-seat main dining room & 22-seat botanical cocktail bar',
       'Curated 5-course Royal Tasting Menu with spirit pairings',
       'Dedicated vegan, gluten-free & customizable spice preparation',
     ],
-    image: '/assets/book-table-bg.jpg',
+    image: '/assets/intro-bg-1-1.jpg',
     cta: { label: 'View Menu', to: '/menu' },
     reverse: false,
   },

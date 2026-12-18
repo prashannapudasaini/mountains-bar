@@ -809,7 +809,7 @@ export const BLOG_POSTS = [
     title: 'The Art of Slow-Simmered Makhani',
     date: 'May 1, 2025',
     categories: ['Curries'],
-    author: 'Chef Lorenzo',
+    author: 'Chef Rajesh',
     readTime: '4 min read',
     image: '/assets/dishes/butter-chicken.jpg',
     secondaryImage: '/assets/dishes/dal-makhani.jpg',
@@ -835,7 +835,7 @@ export const BLOG_POSTS = [
     title: 'Secrets of Hyderabadi Dum Biryani',
     date: 'May 1, 2025',
     categories: ['Biryani'],
-    author: 'Chef Lorenzo',
+    author: 'Chef Rajesh',
     readTime: '5 min read',
     image: '/assets/dishes/hyderabadi-dum-biryani.jpg',
     secondaryImage: '/assets/dishes/cat-mains.jpg',
@@ -861,7 +861,7 @@ export const BLOG_POSTS = [
     title: 'Saffron, Cardamom & Craft Cocktails',
     date: 'May 1, 2025',
     categories: ['Sweets'],
-    author: 'Chef Lorenzo',
+    author: 'Chef Rajesh',
     readTime: '3 min read',
     image: '/assets/dishes/gulab-jamun.jpg',
     secondaryImage: '/assets/dishes/saffron-cardamom-old-fashioned.jpg',
@@ -883,37 +883,37 @@ export const BLOG_POSTS = [
 ];
 
 export const HEAD_CHEF = {
-  name: 'Lorenzo Oliver',
+  name: 'Rajesh Sharma',
   role: 'Head Chef',
   experience: '25+ years of experience',
   headline:
     'Master Chef Creations Designed to Elevate Your Dining Experience with Flawless Flavor and Artistry',
-  bio: 'Trained in classical tandoor mastery and royal Indian kitchens, Chef Lorenzo Oliver brings over two decades of Michelin-starred discipline and aromatic spice craft to every plate served at Mountain Bar & Restaurant.',
-  mainImage: '/assets/chef-man-1.jpg',
-  portraitImage: '/assets/portrait-man-smiling-kitchen-1.jpg',
+  bio: 'Trained in classical tandoor mastery and royal Indian kitchens, Chef Rajesh Sharma brings over two decades of Michelin-starred discipline and aromatic spice craft to every plate served at Mountain Bar & Restaurant.',
+  mainImage: '/assets/indian-head-chef.jpg',
+  portraitImage: '/assets/indian-head-chef.jpg',
   badgeImage: '/assets/kitchen.png',
 };
 
 export const TEAM_CHEFS = [
   {
     id: 'james-anderson',
-    name: 'James Anderson',
+    name: 'Arjun Mehta',
     role: 'Sous Chef',
-    image: '/assets/team-01-2.jpg',
+    image: '/assets/chef-arjun.jpg',
     bio: 'Specialist in slow-simmered Mughlai gravies, whole-spice roasting, and precision kitchen choreography.',
   },
   {
     id: 'smith-miller',
-    name: 'Smith Miller',
+    name: 'Vikram Singh',
     role: 'Tandoor Master',
-    image: '/assets/team-02.jpg',
+    image: '/assets/chef-vikram.jpg',
     bio: 'Curates our charcoal-fired kebabs, blistered artisanal naans, and smoky tikka marinades.',
   },
   {
     id: 'wilson-moore',
-    name: 'Wilson Moore',
+    name: 'Sanjay Iyer',
     role: 'Pastry & Bar Chef',
-    image: '/assets/team-03-1.jpg',
+    image: '/assets/chef-sanjay.jpg',
     bio: 'Master of saffron-infused mithai, artisanal kulfi, and botanical spice cocktail infusions.',
   },
 ];

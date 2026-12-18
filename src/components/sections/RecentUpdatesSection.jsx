@@ -13,7 +13,7 @@ export default function RecentUpdatesSection() {
             className="mb-3"
           />
           <p className="text-sm text-white/75 leading-relaxed">
-            Notes from Chef Lorenzo’s spice pantry, slow-dum rice techniques, and
+            Notes from Chef Rajesh’s spice pantry, slow-dum rice techniques, and
             botanical cocktail pairings from the Mountain kitchen journal.
           </p>
         </div>

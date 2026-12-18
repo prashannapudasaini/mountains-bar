@@ -26,7 +26,7 @@ export default function Footer() {
           {/* Left Dining Photo */}
           <div className="lg:col-span-3 hidden lg:block overflow-hidden border border-white/10">
             <img
-              src="/assets/book-table-bg.jpg"
+              src="/assets/intro-bg-1-1.jpg"
               alt="Mountain Bar & Restaurant dining ambience"
               loading="lazy"
               decoding="async"

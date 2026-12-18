@@ -324,6 +324,10 @@
   color: rgba(255, 255, 255, 0.55);
 }
 
+.elegant-input.pl-11 {
+  padding-left: 44px;
+}
+
 .elegant-input:focus {
   border-color: #DBA543;
   background-color: #181715;

@@ -4,9 +4,9 @@ import { SectionHeading } from '../GoldStar';
 
 export default function TestimonialsSection() {
   return (
-    <section className="py-20 md:py-28 bg-obsidian-bg border-y border-white/10">
+    <section className="py-12 md:py-28 bg-obsidian-bg border-y border-white/10">
       <div className="max-w-360 mx-auto px-5 md:px-10">
-        <div className="text-center mb-10">
+        <div className="text-center mb-6 md:mb-10">
           <SectionHeading
             eyebrow="A word from our guests"
             title="Gathered around the table"
@@ -17,14 +17,14 @@ export default function TestimonialsSection() {
           </p>
         </div>
 
-        <div className="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-5 lg:gap-6">
+        <div className="-mx-5 flex snap-x snap-mandatory gap-3 overflow-x-auto px-5 pb-3 [scrollbar-width:none] [&::-webkit-scrollbar]:hidden md:mx-0 md:grid md:grid-cols-2 md:gap-5 md:overflow-visible md:px-0 md:pb-0 xl:grid-cols-3 lg:gap-6">
           {TESTIMONIALS.map((review) => (
             <article
               key={review.id}
-              className="flex min-h-80 flex-col border border-gold/20 bg-obsidian-elevated p-5 sm:p-6 shadow-[0_12px_36px_rgba(0,0,0,0.16)]"
+              className="flex w-[72%] shrink-0 snap-center flex-col border border-gold/20 bg-obsidian-elevated p-3.5 sm:p-5 md:w-auto md:min-h-72 shadow-[0_12px_36px_rgba(0,0,0,0.16)]"
             >
               <div className="flex items-center gap-3">
-                <div className={`flex h-11 w-11 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white ${review.avatarColor}`}>
+                <div className={`flex h-9 w-9 md:h-11 md:w-11 shrink-0 items-center justify-center rounded-full text-sm font-bold text-white ${review.avatarColor}`}>
                   {review.name.split(/\s|&/).filter(Boolean).map((part) => part[0]).slice(0, 2).join('')}
                 </div>
                 <div className="min-w-0 flex-1">
@@ -45,8 +45,8 @@ export default function TestimonialsSection() {
                 <span>{review.date}</span>
               </div>
 
-              <h4 className="mt-3 font-serif text-xl leading-tight text-gold-light">{review.title}</h4>
-              <p className="mt-3 flex-1 text-sm leading-[1.7] text-white/75">{review.quote}</p>
+              <h4 className="mt-3 font-serif text-base md:text-lg leading-tight text-gold-light">{review.title}</h4>
+              <p className="mt-2 md:mt-3 flex-1 text-xs md:text-[13px] leading-[1.6] text-white/75 line-clamp-4 md:line-clamp-none">{review.quote}</p>
 
               <div className="mt-4 border-t border-white/10 pt-3">
                 <span className="inline-flex max-w-full items-center gap-1.5 border border-gold/30 bg-gold/8 px-2.5 py-1 text-xs font-semibold tracking-wide text-gold-light">

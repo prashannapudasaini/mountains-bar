@@ -48,20 +48,6 @@ export default function PageBanner({
           ))}
         </nav>
       </div>
-
-      {/* Signature Bottom Emerald Curve Notch */}
-      <svg
-        xmlns="http://www.w3.org/2000/svg"
-        width="310"
-        height="155"
-        viewBox="0 0 310 155"
-        className="hidden md:block absolute -bottom-px left-1/2 -translate-x-1/2 z-10 pointer-events-none"
-      >
-        <path
-          fill="#1C1B19"
-          d="M0.428,155.011 C90.619,142.124 142.169,90.688 155.083,0.685 C167.937,90.657 219.455,142.094 309.639,154.903"
-        />
-      </svg>
     </section>
   );
 }

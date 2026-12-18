@@ -149,7 +149,7 @@ export default function StorySection({ variant = 'home' }) {
           <div className="lg:col-span-6 relative pb-10 sm:pb-0 sm:pl-12">
             <div className="arched-frame bg-[#141312] shadow-2xl">
               <img
-                src="/assets/book-table-bg.jpg"
+                src="/assets/intro-bg-1-1.jpg"
                 alt="Mountain Bar & Restaurant candlelit interior"
                 loading="lazy"
                 decoding="async"
